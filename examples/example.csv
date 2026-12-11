@@ -1,0 +1,7 @@
+id,name,role,power,interest,attitude,current_engagement,desired_engagement,evidence,action,owner,due_date,review_date
+S-01,Maya Chen,Project sponsor,5,5,supportive,supportive,leading,Approved the budget in the steering meeting,Ask her to open the launch session,Alex Morgan,2027-01-15,2027-01-20
+S-02,Daniel Okafor,Finance lead,5,2,resistant,neutral,supportive,Raised cost concerns twice in review meetings,Walk through the cost breakdown with him,Alex Morgan,2027-01-10,2027-01-20
+S-03,Priya Nair,Support team lead,2,5,supportive,neutral,supportive,Volunteered her team for the pilot,Share the pilot plan and weekly updates,Jordan Lee,2027-01-12,2027-01-20
+S-04,Tom Alvarez,Facilities contact,1,2,neutral,neutral,neutral,No concerns raised so far,,,,2027-02-01
+S-05,Sara Lindqvist,Operations manager,4,4,neutral,resistant,neutral,Asked for a rollback plan before agreeing,Share the rollback plan and agree the trigger,Alex Morgan,2027-01-08,2027-01-20
+S-06,Ben Carter,End-user representative,3,4,supportive,supportive,supportive,Gave positive feedback in user testing,,,,2027-02-01

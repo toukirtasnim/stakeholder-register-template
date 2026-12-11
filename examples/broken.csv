@@ -1,0 +1,4 @@
+id,name,role,power,interest,attitude,current_engagement,desired_engagement,evidence,action,owner,due_date,review_date
+S-01,Priya Nair,Support team lead,2,5,supportive,neutral,supportive,Volunteered her team for the pilot,,Jordan Lee,2027-01-12,2027-01-20
+S-02,Daniel Okafor,Finance lead,5,5,resistant,neutral,neutral,Raised cost concerns twice in review meetings,,Alex Morgan,2027-01-10,2027-01-20
+S-03,Tom Alvarez,Facilities contact,1,2,neutral,neutral,neutral,No concerns raised so far,,,,2027-02-01
