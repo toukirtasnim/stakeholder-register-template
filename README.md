@@ -1,10 +1,20 @@
 # Stakeholder register template
 
-A free stakeholder register template (CSV and Markdown) with a validator that checks your power/interest quadrants, engagement gaps, and missing actions, owners, and dates — and gives a clear **READY / NOT READY** verdict. Python 3 standard library only, offline, read-only, nothing to install.
+A free stakeholder register template — automated Excel workbook with dashboard, plus CSV and Markdown — with a validator that checks your power/interest quadrants, engagement gaps, and missing actions, owners, and dates — and gives a clear **READY / NOT READY** verdict. Python 3 standard library only, offline, read-only, nothing to install.
 
 Static templates give you blank columns and leave the checking to you. This one also catches the rows that usually slip through: a stakeholder you want to move from neutral to supportive with no action, owner, or due date; a high-power resistant stakeholder with no plan; a review date left in the past. Every row problem names the row and the exact fix.
 
 The example register is fictional, so you can see a finished one — and a deliberately broken one — before you write your own.
+
+## Prefer Excel? Start here
+
+Download **stakeholder-register-template.xlsx** — no sign-up, no macros.
+
+- **Dashboard:** live KPI tiles (stakeholders, manage-closely, engagement gaps, flagged rows, high-power resistant, overdue reviews) and a power/interest quadrant chart that update as you type.
+- **Register:** power/interest 1-5 validation, attitude and engagement dropdowns, auto quadrant / gap / flag columns that turn red when a gap has no action, owner or due date — the same rules the validator checks.
+- **Instructions:** how to fill it in, with the fictional worked example already loaded.
+
+CSV and Markdown below are for the command-line validator and version control.
 
 ## Quickstart — value in 5 minutes
 
